@@ -2,6 +2,10 @@
 
 PROXY protocol (HAProxy's v1 text and v2 binary) for Talaan behind a TCP load balancer.
 
+**Docs:** [`[proxy]` in Configuration](https://talaan-dev.github.io/docs/guides/configuration.html). Built into the `talaan` server since 0.4.0 (inert
+until `[proxy] trusted` is set); on Kubernetes with MetalLB, the chart's `lanService` with
+`externalTrafficPolicy: Local` keeps client addresses without it.
+
 Part of [Talaan](https://github.com/talaan-dev/talaan), a lightweight LDAPv3 + SCIM directory server with a full
 change history. A TCP load balancer (HAProxy, nginx `stream`, Traefik TCP, AWS NLB, ...) hides the client: every
 connection seems to come from the balancer, so Talaan's per-address lockout, rate limit and connection cap would hit
@@ -32,7 +36,7 @@ backend talaan
 
 ```toml
 [dependencies]
-talaan-proxy = { git = "https://github.com/talaan-dev/talaan-proxy", tag = "v0.4.0" }
+talaan-proxy = "0.4.0"
 ```
 
 License: Apache-2.0

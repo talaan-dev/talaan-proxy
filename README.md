@@ -2,7 +2,7 @@
 
 PROXY protocol (HAProxy's v1 text and v2 binary) for Talaan behind a TCP load balancer.
 
-**Docs:** [`[proxy]` in Configuration](https://talaan-dev.github.io/docs/guides/configuration.html). Built into the `talaan` server since 0.4.0 (inert
+**Docs:** [Behind a TCP load balancer](https://talaan-dev.github.io/docs/guides/security.html#behind-a-tcp-load-balancer-proxy-protocol). Built into the `talaan` server since 0.4.0 (inert
 until `[proxy] trusted` is set); on Kubernetes with MetalLB, the chart's `lanService` with
 `externalTrafficPolicy: Local` keeps client addresses without it.
 

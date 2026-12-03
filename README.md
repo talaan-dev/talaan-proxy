@@ -36,7 +36,7 @@ backend talaan
 
 ```toml
 [dependencies]
-talaan-proxy = "0.4.0"
+talaan-proxy = "0.4"
 ```
 
 License: Apache-2.0
